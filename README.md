@@ -1,2 +1,9 @@
 # PDF-bookmarker generator
-exe 파일을 더블 클릭하면 PDF 파일 경로를 입력하라는 안내가 나옵니다.  - 경로를 직접 입력하거나, 파일을 드래그 해서 넣으면 됩니다.  ---  PDF를 생성할 때, 제목은 임시로 설정하기 때문에 제목은 직접 수정 혹은 미리 잡아두시면 편합니다. →  미리 제목 북마크만 넣어두고 프로그램을 사용하면 제목 북마크 밑에 하위 북마크들 잡아줌.  문서 하나를 여러 pdf로 쪼개거나 여러 pdf가 병합된 상태일 때 추천
+When you double-click the .exe file, it asks you to enter the path of a PDF file.
+
+You can type the path or drag the file into the window.
+
+The program sets a temporary title when it creates the PDF, so either edit the title yourself afterward or set it up in advance.
+→ If you add only the title bookmarks before running the program, it places the sub-bookmarks under each title bookmark.
+
+This is recommended when a single document is split into several PDFs or when several PDFs have been merged into one.
